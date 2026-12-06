@@ -1,6 +1,6 @@
-# Dyson One brief — 2026-12-05T20:01:30Z
+# Dyson One brief — 2026-12-06T20:00:25Z
 
-schema v1 · objects **120** · `36c458e1e83d8145`
+schema v1 · objects **120** · `50b7230437d8a431`
 
 Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy number.
 
