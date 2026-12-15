@@ -1,6 +1,6 @@
-# Dyson One brief — 2026-12-14T03:27:27Z
+# Dyson One brief — 2026-12-15T09:42:29Z
 
-schema v1 · objects **120** · `ae6ce9cd69c4df83`
+schema v1 · objects **120** · `b98b55602fa7007c`
 
 Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy number.
 
@@ -35,9 +35,9 @@ Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy numb
 | 19 | 613400 | unknown | 6.0 | — | 0.000343 | 0.000274 | 0.45 |
 | 20 | 2003 EZ16 | unknown | 7.632 | — | 0.000323 | 0.000259 | 0.45 |
 | 21 | 2024 XH2 | unknown | 12.0 | 2026-Dec-28 06:47 | 0.000294 | 0.000235 | 0.35 |
-| 22 | 450237 | unknown | 7.113 | — | 0.000263 | 0.00021 | 0.45 |
-| 23 | 2026 HT | unknown | 12.0 | 2027-Mar-14 00:39 | 0.000234 | 0.000187 | 0.35 |
-| 24 | 2000 AE205 | unknown | 7.696 | — | 0.000226 | 0.000181 | 0.45 |
-| 25 | 2009 TP | unknown | 6.173 | — | 0.000225 | 0.00018 | 0.45 |
+| 22 | 2015 MB54 | unknown | 12.0 | 2027-Apr-01 15:14 | 0.000269 | 0.000215 | 0.35 |
+| 23 | 450237 | unknown | 7.113 | — | 0.000263 | 0.00021 | 0.45 |
+| 24 | 2026 XM6 | unknown | 12.0 | 2027-Jan-02 11:27 | 0.000258 | 0.000206 | 0.35 |
+| 25 | 2026 HT | unknown | 12.0 | 2027-Mar-14 00:39 | 0.000234 | 0.000187 | 0.35 |
 
 Start at `AGENT.md`. Constitution in `CHARTER.md`. No actuators.

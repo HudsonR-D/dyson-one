@@ -2,9 +2,9 @@
   "schema_version": 1,
   "project": "dyson-one",
   "charter": "observe-and-rank",
-  "generated_at": "2026-12-14T03:27:27Z",
+  "generated_at": "2026-12-15T09:42:29Z",
   "count": 120,
-  "hash": "ae6ce9cd69c4df83",
+  "hash": "b98b55602fa7007c",
   "budgets": {
     "http_timeout_s": 45,
     "nhats_limit": 60,
@@ -470,6 +470,27 @@
       ]
     },
     {
+      "designation": "2015 MB54",
+      "name": null,
+      "spec": null,
+      "spec_family": "unknown",
+      "h_mag": 23.99,
+      "diameter_km": 0.0566,
+      "dv_kms": 12.0,
+      "next_approach": "2027-Apr-01 15:14",
+      "approach_au": 0.0313006542333258,
+      "water_score": 0.000269,
+      "pgm_score": 0.000215,
+      "confidence": 0.35,
+      "earth_spot_usd_vanity": 28412.06,
+      "notes": [
+        "diameter estimated from H with albedo 0.14",
+        "delta-v missing; penalty dv=12 km/s applied",
+        "spectral class unknown; scores capped in meaning",
+        "earth_spot_usd_vanity is a toy mass*price, not NPV"
+      ]
+    },
+    {
       "designation": "450237",
       "name": "450237 (2002 XY38)",
       "spec": null,
@@ -484,6 +505,27 @@
       "confidence": 0.45,
       "earth_spot_usd_vanity": 10053.1,
       "notes": [
+        "spectral class unknown; scores capped in meaning",
+        "earth_spot_usd_vanity is a toy mass*price, not NPV"
+      ]
+    },
+    {
+      "designation": "2026 XM6",
+      "name": null,
+      "spec": null,
+      "spec_family": "unknown",
+      "h_mag": 24.053,
+      "diameter_km": 0.0549,
+      "dv_kms": 12.0,
+      "next_approach": "2027-Jan-02 11:27",
+      "approach_au": 0.042055917821699,
+      "water_score": 0.000258,
+      "pgm_score": 0.000206,
+      "confidence": 0.35,
+      "earth_spot_usd_vanity": 26043.7,
+      "notes": [
+        "diameter estimated from H with albedo 0.14",
+        "delta-v missing; penalty dv=12 km/s applied",
         "spectral class unknown; scores capped in meaning",
         "earth_spot_usd_vanity is a toy mass*price, not NPV"
       ]
@@ -942,6 +984,27 @@
       ]
     },
     {
+      "designation": "2026 XY",
+      "name": null,
+      "spec": null,
+      "spec_family": "unknown",
+      "h_mag": 24.966,
+      "diameter_km": 0.0361,
+      "dv_kms": 12.0,
+      "next_approach": "2026-Dec-16 05:17",
+      "approach_au": 0.0198842536747734,
+      "water_score": 0.000137,
+      "pgm_score": 0.00011,
+      "confidence": 0.35,
+      "earth_spot_usd_vanity": 7377.39,
+      "notes": [
+        "diameter estimated from H with albedo 0.14",
+        "delta-v missing; penalty dv=12 km/s applied",
+        "spectral class unknown; scores capped in meaning",
+        "earth_spot_usd_vanity is a toy mass*price, not NPV"
+      ]
+    },
+    {
       "designation": "2004 WH1",
       "name": "(2004 WH1)",
       "spec": null,
@@ -980,27 +1043,6 @@
       ]
     },
     {
-      "designation": "2026 LZ1",
-      "name": null,
-      "spec": null,
-      "spec_family": "unknown",
-      "h_mag": 24.988,
-      "diameter_km": 0.0357,
-      "dv_kms": 12.0,
-      "next_approach": "2026-Dec-14 15:22",
-      "approach_au": 0.0371027928384523,
-      "water_score": 0.000135,
-      "pgm_score": 0.000108,
-      "confidence": 0.35,
-      "earth_spot_usd_vanity": 7156.53,
-      "notes": [
-        "diameter estimated from H with albedo 0.14",
-        "delta-v missing; penalty dv=12 km/s applied",
-        "spectral class unknown; scores capped in meaning",
-        "earth_spot_usd_vanity is a toy mass*price, not NPV"
-      ]
-    },
-    {
       "designation": "2009 OS5",
       "name": "(2009 OS5)",
       "spec": null,
@@ -1015,48 +1057,6 @@
       "confidence": 0.45,
       "earth_spot_usd_vanity": 1911.19,
       "notes": [
-        "spectral class unknown; scores capped in meaning",
-        "earth_spot_usd_vanity is a toy mass*price, not NPV"
-      ]
-    },
-    {
-      "designation": "2026 XU1",
-      "name": null,
-      "spec": null,
-      "spec_family": "unknown",
-      "h_mag": 25.048,
-      "diameter_km": 0.0347,
-      "dv_kms": 12.0,
-      "next_approach": "2026-Dec-14 03:51",
-      "approach_au": 0.0177011123311504,
-      "water_score": 0.00013,
-      "pgm_score": 0.000104,
-      "confidence": 0.35,
-      "earth_spot_usd_vanity": 6587.23,
-      "notes": [
-        "diameter estimated from H with albedo 0.14",
-        "delta-v missing; penalty dv=12 km/s applied",
-        "spectral class unknown; scores capped in meaning",
-        "earth_spot_usd_vanity is a toy mass*price, not NPV"
-      ]
-    },
-    {
-      "designation": "2026 XY",
-      "name": null,
-      "spec": null,
-      "spec_family": "unknown",
-      "h_mag": 25.071,
-      "diameter_km": 0.0344,
-      "dv_kms": 12.0,
-      "next_approach": "2026-Dec-16 05:17",
-      "approach_au": 0.0198859032404025,
-      "water_score": 0.000127,
-      "pgm_score": 0.000102,
-      "confidence": 0.35,
-      "earth_spot_usd_vanity": 6381.21,
-      "notes": [
-        "diameter estimated from H with albedo 0.14",
-        "delta-v missing; penalty dv=12 km/s applied",
         "spectral class unknown; scores capped in meaning",
         "earth_spot_usd_vanity is a toy mass*price, not NPV"
       ]
@@ -1420,6 +1420,27 @@
       ]
     },
     {
+      "designation": "2026 XP5",
+      "name": null,
+      "spec": null,
+      "spec_family": "unknown",
+      "h_mag": 25.525,
+      "diameter_km": 0.0279,
+      "dv_kms": 12.0,
+      "next_approach": "2027-Jan-03 14:05",
+      "approach_au": 0.00558762575218712,
+      "water_score": 9.3e-05,
+      "pgm_score": 7.5e-05,
+      "confidence": 0.35,
+      "earth_spot_usd_vanity": 3408.02,
+      "notes": [
+        "diameter estimated from H with albedo 0.14",
+        "delta-v missing; penalty dv=12 km/s applied",
+        "spectral class unknown; scores capped in meaning",
+        "earth_spot_usd_vanity is a toy mass*price, not NPV"
+      ]
+    },
+    {
       "designation": "2007 VV83",
       "name": "(2007 VV83)",
       "spec": null,
@@ -1665,6 +1686,27 @@
       "dv_kms": 12.0,
       "next_approach": "2027-Mar-03 23:14",
       "approach_au": 0.0355937893000638,
+      "water_score": 7.2e-05,
+      "pgm_score": 5.8e-05,
+      "confidence": 0.35,
+      "earth_spot_usd_vanity": 2030.03,
+      "notes": [
+        "diameter estimated from H with albedo 0.14",
+        "delta-v missing; penalty dv=12 km/s applied",
+        "spectral class unknown; scores capped in meaning",
+        "earth_spot_usd_vanity is a toy mass*price, not NPV"
+      ]
+    },
+    {
+      "designation": "2016 FL14",
+      "name": null,
+      "spec": null,
+      "spec_family": "unknown",
+      "h_mag": 25.9,
+      "diameter_km": 0.0235,
+      "dv_kms": 12.0,
+      "next_approach": "2027-Apr-01 22:13",
+      "approach_au": 0.041946958467689,
       "water_score": 7.2e-05,
       "pgm_score": 5.8e-05,
       "confidence": 0.35,
@@ -2138,27 +2180,6 @@
       ]
     },
     {
-      "designation": "2026 WD5",
-      "name": null,
-      "spec": null,
-      "spec_family": "unknown",
-      "h_mag": 26.708,
-      "diameter_km": 0.0162,
-      "dv_kms": 12.0,
-      "next_approach": "2026-Dec-14 10:40",
-      "approach_au": 0.00998143411642316,
-      "water_score": 4.1e-05,
-      "pgm_score": 3.3e-05,
-      "confidence": 0.35,
-      "earth_spot_usd_vanity": 664.82,
-      "notes": [
-        "diameter estimated from H with albedo 0.14",
-        "delta-v missing; penalty dv=12 km/s applied",
-        "spectral class unknown; scores capped in meaning",
-        "earth_spot_usd_vanity is a toy mass*price, not NPV"
-      ]
-    },
-    {
       "designation": "2023 BP2",
       "name": "(2023 BP2)",
       "spec": null,
@@ -2336,27 +2357,6 @@
       "pgm_score": 1.8e-05,
       "confidence": 0.35,
       "earth_spot_usd_vanity": 193.87,
-      "notes": [
-        "diameter estimated from H with albedo 0.14",
-        "delta-v missing; penalty dv=12 km/s applied",
-        "spectral class unknown; scores capped in meaning",
-        "earth_spot_usd_vanity is a toy mass*price, not NPV"
-      ]
-    },
-    {
-      "designation": "2026 XT4",
-      "name": null,
-      "spec": null,
-      "spec_family": "unknown",
-      "h_mag": 27.798,
-      "diameter_km": 0.0098,
-      "dv_kms": 12.0,
-      "next_approach": "2026-Dec-14 01:00",
-      "approach_au": 0.00151469065190725,
-      "water_score": 1.9e-05,
-      "pgm_score": 1.6e-05,
-      "confidence": 0.35,
-      "earth_spot_usd_vanity": 147.47,
       "notes": [
         "diameter estimated from H with albedo 0.14",
         "delta-v missing; penalty dv=12 km/s applied",
