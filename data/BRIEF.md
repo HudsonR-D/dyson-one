@@ -1,6 +1,6 @@
-# Dyson One brief — 2026-12-18T17:29:49Z
+# Dyson One brief — 2026-12-19T16:41:14Z
 
-schema v1 · objects **120** · `550b6d434ec567d9`
+schema v1 · objects **120** · `cfd4e45a605382d3`
 
 Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy number.
 
@@ -8,7 +8,7 @@ Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy numb
 
 - unknown_low_dv: 2000 SG344, 2006 BZ147, 2009 HC, 2007 CS5, 2010 JK1, 2009 UY19, 2009 BW2, 2007 YF
 - missing_approach: 2000 AE205, 2000 AG6, 2000 SG344, 2000 UK11, 2001 AV43, 2001 CQ36, 2001 VE2, 2002 LW
-- high_water: 99942, 474158, 341843, 2020 OP3, 2009 UY19, 535844, 2024 RR14, 2026 YO
+- high_water: 99942, 474158, 341843, 2020 OP3, 2009 UY19, 535844, 2026 YO, 2024 RR14
 
 ## Rank
 
@@ -20,8 +20,8 @@ Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy numb
 | 4 | 2020 OP3 | unknown | 12.0 | 2027-Jan-28 23:33 | 0.002196 | 0.001757 | 0.35 |
 | 5 | 2009 UY19 | unknown | 5.079 | — | 0.001525 | 0.00122 | 0.45 |
 | 6 | 535844 | unknown | 12.0 | 2027-Mar-04 20:59 | 0.001147 | 0.000918 | 0.35 |
-| 7 | 2024 RR14 | unknown | 12.0 | 2027-Jan-13 19:24 | 0.001049 | 0.000839 | 0.35 |
-| 8 | 2026 YO | unknown | 12.0 | 2026-Dec-24 08:15 | 0.00097 | 0.000776 | 0.35 |
+| 7 | 2026 YO | unknown | 12.0 | 2026-Dec-24 08:15 | 0.00105 | 0.00084 | 0.35 |
+| 8 | 2024 RR14 | unknown | 12.0 | 2027-Jan-13 19:24 | 0.001049 | 0.000839 | 0.35 |
 | 9 | 2015 DG200 | unknown | 12.0 | 2027-Jan-22 12:01 | 0.00087 | 0.000696 | 0.35 |
 | 10 | 363305 | unknown | 7.97 | — | 0.000797 | 0.000638 | 0.45 |
 | 11 | 433303 | unknown | 6.681 | — | 0.00059 | 0.000472 | 0.45 |
@@ -35,9 +35,9 @@ Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy numb
 | 19 | 450237 | unknown | 7.113 | — | 0.000263 | 0.00021 | 0.45 |
 | 20 | 2026 XS9 | unknown | 12.0 | 2026-Dec-19 07:00 | 0.00026 | 0.000208 | 0.35 |
 | 21 | 2026 XM6 | unknown | 12.0 | 2027-Jan-02 11:27 | 0.000258 | 0.000206 | 0.35 |
-| 22 | 2026 HT | unknown | 12.0 | 2027-Mar-14 00:39 | 0.000234 | 0.000187 | 0.35 |
-| 23 | 2000 AE205 | unknown | 7.696 | — | 0.000226 | 0.000181 | 0.45 |
-| 24 | 2009 TP | unknown | 6.173 | — | 0.000225 | 0.00018 | 0.45 |
-| 25 | 2020 XA5 | unknown | 12.0 | 2027-Jan-27 00:12 | 0.000219 | 0.000175 | 0.35 |
+| 22 | 2026 YV | unknown | 12.0 | 2026-Dec-21 10:02 | 0.000245 | 0.000196 | 0.35 |
+| 23 | 2026 HT | unknown | 12.0 | 2027-Mar-14 00:39 | 0.000234 | 0.000187 | 0.35 |
+| 24 | 2000 AE205 | unknown | 7.696 | — | 0.000226 | 0.000181 | 0.45 |
+| 25 | 2009 TP | unknown | 6.173 | — | 0.000225 | 0.00018 | 0.45 |
 
 Start at `AGENT.md`. Constitution in `CHARTER.md`. No actuators.
