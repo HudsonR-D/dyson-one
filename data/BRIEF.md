@@ -1,6 +1,6 @@
-# Dyson One brief — 2026-12-24T18:26:44Z
+# Dyson One brief — 2026-12-25T18:28:35Z
 
-schema v1 · objects **120** · `564026a123fc0c38`
+schema v1 · objects **120** · `be036f42a031ccc8`
 
 Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy number.
 
@@ -8,7 +8,7 @@ Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy numb
 
 - unknown_low_dv: 2000 SG344, 2006 BZ147, 2009 HC, 2007 CS5, 2010 JK1, 2009 UY19, 2009 BW2, 2007 YF
 - missing_approach: 2000 AE205, 2000 AG6, 2000 SG344, 2000 UK11, 2001 AV43, 2001 CQ36, 2001 VE2, 2002 LW
-- high_water: 506074, 99942, 474158, 341843, 2020 OP3, 2009 UY19, 535844, 2026 YO
+- high_water: 506074, 99942, 474158, 341843, 2020 OP3, 2009 UY19, 535844, 2024 RR14
 
 ## Rank
 
@@ -21,10 +21,10 @@ Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy numb
 | 5 | 2020 OP3 | unknown | 12.0 | 2027-Jan-28 23:33 | 0.002196 | 0.001757 | 0.35 |
 | 6 | 2009 UY19 | unknown | 5.079 | — | 0.001525 | 0.00122 | 0.45 |
 | 7 | 535844 | unknown | 12.0 | 2027-Mar-04 20:59 | 0.001147 | 0.000918 | 0.35 |
-| 8 | 2026 YO | unknown | 12.0 | 2026-Dec-24 08:15 | 0.00105 | 0.00084 | 0.35 |
-| 9 | 2024 RR14 | unknown | 12.0 | 2027-Jan-13 19:24 | 0.001049 | 0.000839 | 0.35 |
-| 10 | 2024 EU4 | unknown | 12.0 | 2027-Mar-27 18:01 | 0.000986 | 0.000789 | 0.35 |
-| 11 | 2015 DG200 | unknown | 12.0 | 2027-Jan-22 12:01 | 0.00087 | 0.000696 | 0.35 |
+| 8 | 2024 RR14 | unknown | 12.0 | 2027-Jan-13 19:24 | 0.001049 | 0.000839 | 0.35 |
+| 9 | 2024 EU4 | unknown | 12.0 | 2027-Mar-27 18:01 | 0.000986 | 0.000789 | 0.35 |
+| 10 | 2015 DG200 | unknown | 12.0 | 2027-Jan-22 12:01 | 0.00087 | 0.000696 | 0.35 |
+| 11 | 678964 | unknown | 12.0 | 2027-Apr-06 06:43 | 0.000807 | 0.000645 | 0.35 |
 | 12 | 363305 | unknown | 7.97 | — | 0.000797 | 0.000638 | 0.45 |
 | 13 | 673675 | unknown | 12.0 | 2027-Mar-17 03:25 | 0.000753 | 0.000602 | 0.35 |
 | 14 | 433303 | unknown | 6.681 | — | 0.00059 | 0.000472 | 0.45 |
