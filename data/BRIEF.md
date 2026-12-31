@@ -1,6 +1,6 @@
-# Dyson One brief — 2026-12-30T19:10:21Z
+# Dyson One brief — 2026-12-31T19:38:10Z
 
-schema v1 · objects **119** · `7e4dfd5c3501fadf`
+schema v1 · objects **119** · `6ec7215ee72e9e75`
 
 Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy number.
 
@@ -36,8 +36,8 @@ Scores are research ranks, not mine plans. `earth_spot_usd_vanity` is a toy numb
 | 20 | 613862 | unknown | 5.579 | — | 0.000354 | 0.000283 | 0.45 |
 | 21 | 613400 | unknown | 6.0 | — | 0.000343 | 0.000274 | 0.45 |
 | 22 | 2003 EZ16 | unknown | 7.632 | — | 0.000323 | 0.000259 | 0.45 |
-| 23 | 2017 YL5 | unknown | 12.0 | 2026-Dec-30 08:48 | 0.000307 | 0.000245 | 0.35 |
-| 24 | 2015 MB54 | unknown | 12.0 | 2027-Apr-01 15:14 | 0.000269 | 0.000215 | 0.35 |
-| 25 | 450237 | unknown | 7.113 | — | 0.000263 | 0.00021 | 0.45 |
+| 23 | 2015 MB54 | unknown | 12.0 | 2027-Apr-01 15:14 | 0.000269 | 0.000215 | 0.35 |
+| 24 | 450237 | unknown | 7.113 | — | 0.000263 | 0.00021 | 0.45 |
+| 25 | 2026 XM6 | unknown | 12.0 | 2027-Jan-02 11:18 | 0.00026 | 0.000208 | 0.35 |
 
 Start at `AGENT.md`. Constitution in `CHARTER.md`. No actuators.
